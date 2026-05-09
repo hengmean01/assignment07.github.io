@@ -1,0 +1,183 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+.app-container {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  height: 100vh;
+  background: white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  
+}
+
+.logo {
+  color: rgb(214, 3, 3);
+  margin-bottom: 20px;
+}
+
+.menu-item {
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.menu-item i {
+  margin-right: 10px;
+}
+
+.menu-item.active,
+.menu-item:hover {
+  background: #eee;
+  color: black;
+  font-weight: bold;
+}
+
+/* Premium */
+.premium-box {
+  margin-top: auto;
+  background: #f1f1f1;
+  padding: 15px;
+  border-radius: 15px;
+}
+
+.premium-box button {
+  background: rgb(214, 3, 3);
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 20px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+/* Main */
+.main {
+  flex: 1;
+  padding: 20px;
+}
+
+/* Topbar */
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.search {
+  background: #eee;
+  padding: 8px 15px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  margin-left: 100px;
+  width: 40%;
+}
+
+.search input {
+  border: none;
+  outline: none;
+  background: transparent;
+  margin-left: 10px;
+  width: 100%;
+}
+
+.right i {
+  margin-left: 15px;
+  cursor: pointer;
+}
+
+/* Categories */
+.categories {
+  margin: 20px 0;
+}
+
+.categories button {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 20px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.categories .active {
+  background: black;
+  color: white;
+}
+
+/* Videos Grid */
+.videos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+/* Card */
+.card {
+  cursor: pointer;
+}
+
+.thumb {
+  position: relative;
+}
+
+.thumb img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.time {
+  position: absolute;
+  bottom: 5px;
+  right: 5px;
+  background: black;
+  color: white;
+  font-size: 12px;
+  padding: 2px 5px;
+  border-radius: 5px;
+}
+
+.info h4 {
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+.info p {
+  font-size: 12px;
+  color: gray;
+}
+
+.info span {
+  font-size: 11px;
+  color: gray;
+}
+.list {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.list i{
+  margin-top: -17px;
+}
+.profile {
+  display: flex;
+  gap: 5px;
+}
+.profile img {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  object-fit: cover;
+}
